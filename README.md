@@ -60,7 +60,7 @@ streamlit run app/app.py
 
 ## 🌐 Live Demo
 
-(Add your deployed Streamlit link here)
+https://machine-learning---social-media-sentiment-analysis-dashboard-8.streamlit.app/
 
 ---
 
